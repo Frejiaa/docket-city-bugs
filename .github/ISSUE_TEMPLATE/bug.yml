@@ -1,0 +1,55 @@
+name: Report a bug
+description: Something in Docket City is broken, looks wrong or teaches something wrong.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping! Reports are public, so please leave out names, emails and anything private. Found a security problem? Use the private way in the security policy instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+      placeholder: I clicked the bed at home and the screen stayed black.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen too?
+      placeholder: |
+        1. Go home
+        2. Click the bed
+        3. ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the game?
+      options:
+        - City, home, shop or cafe
+        - A lesson or a drill
+        - A practice tool
+        - A dungeon or a boss
+        - Voice or microphone
+        - Menu, settings or save
+        - Starting the game
+        - A fact, rule or fee that is wrong
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you play?
+      options:
+        - The owl file on Windows
+        - index.html in my browser
+        - On a website
+    validations:
+      required: true
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot or error text
+      description: You can drag a picture in here. Please check it for private things first.
